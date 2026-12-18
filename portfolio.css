@@ -57,13 +57,40 @@
   width: min(68%, 19rem);
 }
 
+@font-face {
+  font-family: "Petey Geist";
+  src: url("assets/petey-geist.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 .project-art--petey {
-  background: #c9ff5c url("assets/petey-orbits.svg") center / cover;
+  container-type: inline-size;
+  background: #000;
 }
 
 .project-art--petey img {
-  width: min(48%, 14rem);
+  position: absolute;
+  right: 0;
+  width: 54%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
 }
+
+.petey-wordmark {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  gap: .27em;
+  margin-left: 7.5cqw;
+  color: #fbfbf8;
+  font: 610 10.8cqw/1 "Petey Geist", Arial, sans-serif;
+  letter-spacing: -.052em;
+  z-index: 2;
+}
+
+.petey-wordmark svg { width: 1.02em; height: 1.02em; }
 
 .portfolio-project h3 {
   margin: 1.25rem 0 0;
